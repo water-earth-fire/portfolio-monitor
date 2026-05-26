@@ -94,7 +94,7 @@ if __name__ == "__main__":
     mm_pct, xrp_notl   = deribit_stats()
 
     msg = (
-        f"*XRP:* ${price:,.2f}  |  *NAV/sh:* ${nav_per_share:.0f}  |  *FV 5x:* ${fv:.0f}\n"
-        f"📉 *DRB MM:* {mm_pct:.2f}%  |  🌀 *XRP Notional:* {xrp_notl:,.0f}"
+        f"📉 *DRB MM:* {mm_pct:.2f}%  |  🌀 *XRP Notional:* {xrp_notl:,.0f}\n"
+        f"*XRP:* ${price:,.2f}  |  *NAV/sh:* ${nav_per_share:.0f}  |  *FV 5x:* ${fv:.0f}"
     )
     send_telegram(msg)
